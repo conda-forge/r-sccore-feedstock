@@ -3,7 +3,7 @@
 
 package:
   name: r-sccore
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ad0675ae5eb0a743b43e9a782106013cf8253010b541a6a611a91a87bdf78a6b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
